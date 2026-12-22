@@ -146,6 +146,23 @@ export const products: Product[] = [
     hoverBorder: 'hover:border-sky-500/40',
   },
   {
+    id: 'rtrace',
+    name: 'rtrace',
+    kinds: ['SaaS'],
+    tagline: 'Hosted OpenTelemetry tracing — search any trace in seconds',
+    description:
+      'Point any OpenTelemetry SDK or Collector at rtrace with a per-service key and see every request end to end. Search by trace or span id, keep errors and slow traces with tail sampling, and force-store a single request with a header when you are debugging.',
+    highlights: [
+      'Standard OTLP over HTTP and gRPC — no proprietary agent',
+      'Tail sampling keeps whole traces with errors or slow spans',
+      'GoFr apps send traces with three config values, no code',
+    ],
+    href: 'https://rtrace.dev',
+    linkLabel: 'rtrace.dev',
+    logo: '/logos/rtrace.svg',
+    hoverBorder: 'hover:border-violet-500/40',
+  },
+  {
     id: 'formatter',
     name: 'Formatter',
     kinds: ['Chrome Extension'],
